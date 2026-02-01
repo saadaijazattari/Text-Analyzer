@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Text Analyzer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-900 via-blue-800 to-gray-900 min-h-screen flex items-center justify-center">
+
+  <div class="bg-gray-800 w-full max-w-xl p-8 rounded-3xl shadow-2xl space-y-6">
+
+
+    <h1 class="text-3xl font-extrabold text-center text-white drop-shadow-md">
+      Text Analyzer
+    </h1>
+
+
+    <textarea
+  rows="6"
+  placeholder="Enter your text here..."
+  class="w-full resize-none rounded-2xl bg-gray-900 text-white
+         px-5 py-4 text-lg
+         border border-gray-600
+         placeholder-gray-400
+         focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500
+         shadow-inner shadow-black/40
+         transition duration-200"
+></textarea>
+
+
+    <div class="text-center text-white text-lg font-semibold">
+      <div id="resultBox" class="flex flex-wrap justify-center gap-3">
+  
+</div>
+
+    </div>
+
+
+
+    <div class="flex justify-center">
+      <button onclick="GetResult()" id="analyzeBtn" class="bg-blue-600 text-white py-3 px-6 rounded-xl font-semibold text-lg shadow-md
+             hover:bg-teal-500 hover:scale-105 transition-transform duration-200 ease-in-out">
+        Analyze
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
